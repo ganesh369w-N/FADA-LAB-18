@@ -1,6 +1,6 @@
 # Experiment 2: Data Cleaning and Manipulation with NumPy and Pandas
 
-**G.GANESH** · **25MVCDR0018**
+**G.GANESH** · **25MVCSDR0018**
 
 ## Aim
 To perform data cleaning and manipulation using NumPy and Pandas on a real-world Titanic dataset.
