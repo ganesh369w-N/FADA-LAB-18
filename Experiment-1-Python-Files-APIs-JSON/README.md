@@ -1,6 +1,6 @@
 # Experiment 1: Python Essentials – Files, APIs & JSON
 
-**G.GANESH** · **25MVCSD0010**
+**G.GANESH** · **25MVCDR0018**
 
 ## Aim
 Write a Python script that reads student records from a CSV file, calculates each student's total marks and grade using functions, lists and dictionaries, fetches supplementary information from a public REST API, and saves the combined result in a JSON file.
